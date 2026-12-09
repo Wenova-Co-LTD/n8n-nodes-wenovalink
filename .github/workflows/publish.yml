@@ -16,6 +16,9 @@ jobs:
       id-token: write
       contents: read
 
+    env:
+      RELEASE_MODE: 'true'
+
     steps:
       - uses: actions/checkout@v4
 
