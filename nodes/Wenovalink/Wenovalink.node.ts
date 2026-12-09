@@ -1,8 +1,6 @@
 import { NodeConnectionTypes, type INodeType, type INodeTypeDescription } from 'n8n-workflow';
 import { smsDescription } from './resources/sms';
 
-// SMS has billing side effects; omit usableAsTool (types do not allow `false`).
-// eslint-disable-next-line @n8n/community-nodes/node-usable-as-tool -- not an AI tool
 export class Wenovalink implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Wenova Link',
@@ -15,6 +13,7 @@ export class Wenovalink implements INodeType {
 		defaults: {
 			name: 'Wenova Link',
 		},
+		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
 		credentials: [

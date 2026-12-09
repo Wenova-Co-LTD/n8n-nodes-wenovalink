@@ -175,6 +175,7 @@ Never commit real tokens to source control. Use n8n Credentials only.
 - This node does not expose wallet, balance, top-up, or delivery-status APIs.
 - Treat n8n execution logs and error payloads carefully; avoid logging credential values in custom nodes or Code nodes downstream.
 - Restrict who can edit workflows that send SMS in shared n8n instances.
+- When using Wenova Link as an AI Agent tool, require human approval before any Send SMS action. Unsupervised agent sends can message real recipients and consume SMS package credit.
 
 ## Troubleshooting
 
