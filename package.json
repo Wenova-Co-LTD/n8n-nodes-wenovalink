@@ -65,5 +65,9 @@
     "n8n-workflow": {
       "optional": true
     }
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": "true"
   }
 }
