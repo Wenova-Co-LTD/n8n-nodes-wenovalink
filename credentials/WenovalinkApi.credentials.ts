@@ -1,38 +1,37 @@
-
-import type {
-    IAuthenticateGeneric,
-    ICredentialType,
-    INodeProperties,
-} from 'n8n-workflow';
+import type { IAuthenticateGeneric, Icon, ICredentialType, INodeProperties } from 'n8n-workflow';
 
 export class WenovalinkApi implements ICredentialType {
-    name = 'wenovalinkApi';
+	name = 'wenovalinkApi';
 
-    displayName = 'Wenova Link API';
+	displayName = 'Wenova Link API';
 
-    documentationUrl =
-        'https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink#credentials';
+	icon: Icon = {
+		light: 'file:../nodes/Wenovalink/wenovalink.svg',
+		dark: 'file:../nodes/Wenovalink/wenovalink.dark.svg',
+	};
 
-    properties: INodeProperties[] = [
-        {
-            displayName: 'API Token',
-            name: 'apiKey',
-            type: 'string',
-            typeOptions: {
-                password: true,
-            },
-            required: true,
-            default: '',
-            description: 'Your API Token from Wenova Link Dashboard',
-        },
-    ];
+	documentationUrl = 'https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink#credentials';
 
-    authenticate: IAuthenticateGeneric = {
-        type: 'generic',
-        properties: {
-            body: {
-                token: '={{$credentials.apiKey}}',
-            },
-        },
-    };
+	properties: INodeProperties[] = [
+		{
+			displayName: 'API Token',
+			name: 'apiToken',
+			type: 'string',
+			typeOptions: {
+				password: true,
+			},
+			required: true,
+			default: '',
+			description: 'API token from the Wenova Link dashboard. Sent as token in the request body.',
+		},
+	];
+
+	authenticate: IAuthenticateGeneric = {
+		type: 'generic',
+		properties: {
+			body: {
+				token: '={{$credentials.apiToken}}',
+			},
+		},
+	};
 }
