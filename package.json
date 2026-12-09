@@ -1,18 +1,29 @@
 {
   "name": "n8n-nodes-wenovalink",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "n8n community node to send SMS with Wenova Link",
   "license": "MIT",
-  "homepage": "https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink",
-  "keywords": ["n8n-community-node-package", "wenova", "sms"],
+  "homepage": "https://wenovalink.com",
   "author": {
-    "name": "Phonepaseuth Keodouangchit",
+    "name": "WENOVA CO., LTD.",
     "email": "156506425+Black13313@users.noreply.github.com"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink.git"
+    "url": "git+https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink.git"
   },
+  "bugs": {
+    "url": "https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink/issues"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "wenova",
+    "wenovalink",
+    "sms",
+    "otp",
+    "laos"
+  ],
   "scripts": {
     "build": "n8n-node build",
     "build:watch": "tsc --watch",
@@ -22,12 +33,20 @@
     "release": "n8n-node release",
     "prepublishOnly": "n8n-node prerelease"
   },
-  "files": ["dist"],
+  "files": [
+    "dist/credentials",
+    "dist/nodes",
+    "dist/package.json"
+  ],
   "n8n": {
     "n8nNodesApiVersion": 1,
     "strict": true,
-    "credentials": ["dist/credentials/WenovalinkApi.credentials.js"],
-    "nodes": ["dist/nodes/Wenovalink/Wenovalink.node.js"]
+    "credentials": [
+      "dist/credentials/WenovalinkApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Wenovalink/Wenovalink.node.js"
+    ]
   },
   "devDependencies": {
     "@n8n/node-cli": "1.6.0",

@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2026-12-09
+
+### Added
+
+- Initial public release of the Wenova Link community node for n8n
+- Send SMS operation (`POST /sms/package`) for OTP and transactional messaging
+- Secure Wenova Link API credentials with password-protected API Token storage
+- Light and dark mode node icons
+- Declarative node integration for n8n workflow automation
+- Documentation for installation, credentials, usage, security, and troubleshooting
+
+[1.0.0]: https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink/releases/tag/v1.0.0

@@ -10,7 +10,8 @@ export class WenovalinkApi implements ICredentialType {
 		dark: 'file:../nodes/Wenovalink/wenovalink.dark.svg',
 	};
 
-	documentationUrl = 'https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink#credentials';
+	documentationUrl =
+		'https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink?tab=readme-ov-file#api-token-configuration';
 
 	properties: INodeProperties[] = [
 		{

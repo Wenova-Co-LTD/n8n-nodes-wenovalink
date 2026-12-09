@@ -6,7 +6,7 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink?tab=readme-ov-file#credentials"
+				"url": "https://github.com/Wenova-Co-LTD/n8n-nodes-wenovalink?tab=readme-ov-file#api-token-configuration"
 			}
 		],
 		"primaryDocumentation": [
