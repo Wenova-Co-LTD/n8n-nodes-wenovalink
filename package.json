@@ -1,12 +1,12 @@
 {
   "name": "n8n-nodes-wenovalink",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "n8n community node to send SMS with Wenova Link",
   "license": "MIT",
   "homepage": "https://wenovalink.com",
   "author": {
     "name": "WENOVA CO., LTD.",
-    "email": "156506425+Black13313@users.noreply.github.com"
+    "email": "wenovacompany@gmail.com"
   },
   "repository": {
     "type": "git",
