@@ -1,12 +1,4 @@
-import type {
-	ICredentialDataDecryptedObject,
-	ICredentialsDecrypted,
-	ICredentialTestFunctions,
-	INodeCredentialTestResult,
-	INodeType,
-	INodeTypeDescription,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import { NodeConnectionTypes, type INodeType, type INodeTypeDescription } from 'n8n-workflow';
 import { smsDescription } from './resources/sms';
 
 // SMS has billing side effects; omit usableAsTool (types do not allow `false`).
@@ -29,7 +21,6 @@ export class Wenovalink implements INodeType {
 			{
 				name: 'wenovalinkApi',
 				required: true,
-				testedBy: 'wenovalinkApiCredentialTest',
 			},
 		],
 		requestDefaults: {
@@ -55,30 +46,5 @@ export class Wenovalink implements INodeType {
 			},
 			...smsDescription,
 		],
-	};
-
-	methods = {
-		credentialTest: {
-			async wenovalinkApiCredentialTest(
-				this: ICredentialTestFunctions,
-				credential: ICredentialsDecrypted,
-			): Promise<INodeCredentialTestResult> {
-				const data = credential.data as ICredentialDataDecryptedObject | undefined;
-				const apiToken = typeof data?.apiToken === 'string' ? data.apiToken.trim() : '';
-
-				if (!apiToken) {
-					return {
-						status: 'Error',
-						message: 'API Token is required',
-					};
-				}
-
-				// Intentionally no HTTP call: testing via Send SMS would incur charges.
-				return {
-					status: 'OK',
-					message: 'API Token is set. Send a test SMS from a workflow to verify delivery.',
-				};
-			},
-		},
 	};
 }

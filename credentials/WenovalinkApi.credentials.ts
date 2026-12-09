@@ -1,4 +1,10 @@
-import type { IAuthenticateGeneric, Icon, ICredentialType, INodeProperties } from 'n8n-workflow';
+import type {
+	IAuthenticateGeneric,
+	Icon,
+	ICredentialTestRequest,
+	ICredentialType,
+	INodeProperties,
+} from 'n8n-workflow';
 
 export class WenovalinkApi implements ICredentialType {
 	name = 'wenovalinkApi';
@@ -32,6 +38,18 @@ export class WenovalinkApi implements ICredentialType {
 		properties: {
 			body: {
 				token: '={{$credentials.apiToken}}',
+			},
+		},
+	};
+
+	test: ICredentialTestRequest = {
+		request: {
+			baseURL: 'https://apimicroservices.wenova.fun',
+			url: '/sms/token/verify',
+			method: 'POST',
+			headers: {
+				'Content-Type': 'application/json',
+				Accept: 'application/json',
 			},
 		},
 	};

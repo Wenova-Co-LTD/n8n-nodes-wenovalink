@@ -87,7 +87,8 @@ Ensure your n8n instance is configured to load community packages, then restart 
 - The token is stored by n8n as a password-type secret.
 - On each Send SMS request, the node adds the token to the JSON body as `token`.
 - This package does not hardcode tokens and does not write the token to node output.
-- The credential **Test** action only checks that a token value is present. It does **not** call the Send SMS API, so testing credentials will not send messages or incur SMS charges.
+- The credential **Test** action calls `POST /sms/token/verify` to validate the API Token with Wenova Link. This check does **not** send SMS and does **not** incur SMS charges.
+- A valid token returns HTTP 200. An invalid token returns HTTP 401. A forbidden account returns HTTP 403.
 
 ## Send SMS operation
 

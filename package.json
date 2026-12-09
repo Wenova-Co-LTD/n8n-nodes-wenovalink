@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-wenovalink",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "n8n community node to send SMS with Wenova Link",
   "license": "MIT",
   "homepage": "https://wenovalink.com",
