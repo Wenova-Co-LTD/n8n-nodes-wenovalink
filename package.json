@@ -30,11 +30,19 @@
     "nodes": ["dist/nodes/Wenovalink/Wenovalink.node.js"]
   },
   "devDependencies": {
-    "@n8n/node-cli": "*",
+    "@n8n/node-cli": "1.6.0",
     "eslint": "9.32.0",
+    "n8n-workflow": "3.6.0",
     "prettier": "3.6.2",
     "release-it": "^21.1.0",
     "typescript": "5.9.2"
   },
-  "peerDependencies": { "n8n-workflow": "*" }
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "peerDependenciesMeta": {
+    "n8n-workflow": {
+      "optional": true
+    }
+  }
 }
