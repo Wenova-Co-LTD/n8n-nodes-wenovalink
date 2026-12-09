@@ -34,6 +34,8 @@
     "prepublishOnly": "n8n-node prerelease"
   },
   "files": [
+    "CHANGELOG.md",
+    "LICENSE",
     "dist/credentials",
     "dist/nodes",
     "dist/package.json"
