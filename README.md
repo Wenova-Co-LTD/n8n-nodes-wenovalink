@@ -1,5 +1,9 @@
 # n8n-nodes-wenovalink
 
+<p align="center">
+  <img src="docs/logos/wenovalink-wordmark.svg" alt="Wenovalink" width="280" />
+</p>
+
 This is an n8n community node. It lets you use _app/service name_ in your n8n workflows.
 
 _App/service name_ is _one or two sentences describing the service this node integrates with_.
